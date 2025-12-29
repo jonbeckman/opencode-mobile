@@ -1,4 +1,4 @@
-# OpenPad
+# OpenCode Mobile
 
 A mobile client for [OpenCode](https://opencode.ai) - the AI coding assistant. Built with Expo and React Native.
 
@@ -20,7 +20,7 @@ A mobile client for [OpenCode](https://opencode.ai) - the AI coding assistant. B
 ## Requirements
 
 - Node.js 18+
-- npm or yarn
+- pnpm
 - iOS Simulator (Mac) or Android Emulator, or physical device with Expo Go
 
 ## Installation
@@ -28,20 +28,20 @@ A mobile client for [OpenCode](https://opencode.ai) - the AI coding assistant. B
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/R44VC0RP/openpad.git
-cd openpad
+git clone https://github.com/jonbeckman/opencode-mobile.git
+cd opencode-mobile
 ```
 
 2. Install dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 3. Start the development server:
 
 ```bash
-npm start
+pnpm start
 ```
 
 4. Run on your device:
@@ -58,7 +58,7 @@ npm start
 ## Project Structure
 
 ```
-openpad/
+opencode-mobile/
 ├── App.tsx                 # Main app entry point with navigation
 ├── src/
 │   ├── components/         # Reusable UI components
@@ -135,7 +135,7 @@ We follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 ### Reporting Issues
 
-Found a bug or have a feature request? [Open an issue](https://github.com/R44VC0RP/openpad/issues) with:
+Found a bug or have a feature request? [Open an issue](https://github.com/jonbeckman/opencode-mobile/issues) with:
 
 - Clear description of the problem or feature
 - Steps to reproduce (for bugs)

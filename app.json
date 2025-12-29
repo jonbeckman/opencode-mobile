@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "OpenPad",
-    "slug": "openpad",
+    "name": "OpenCode Mobile",
+    "slug": "opencode-mobile",
     "version": "1.0.0",
-    "scheme": "openpad",
+    "scheme": "opencode-mobile",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -15,7 +15,7 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.openpad.app"
+      "bundleIdentifier": "com.opencodemobile.app"
     },
     "android": {
       "adaptiveIcon": {
